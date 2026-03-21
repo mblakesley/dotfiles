@@ -49,7 +49,7 @@ source ~/.config/powerlevel10k/powerlevel10k.zsh-theme
 source ~/.config/aliases
 
 
-### EXTRAS ADDED FOR CLI TOOLS
+# --- EXTRAS ADDED FOR CLI TOOLS ---
 # Homebrew
 eval "$(/opt/homebrew/bin/brew shellenv)"
 # FZF
