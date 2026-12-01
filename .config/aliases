@@ -26,6 +26,7 @@ alias vccf='vim ~/.claude/settings.json'
 alias vccf-local='vim .claude/settings.local.json'
 alias vcmd='vim ~/.claude/CLAUDE.md'
 alias vgit='vim ~/.gitconfig'
+alias vvim='vim ~/.config/nvim/init.vim'
 alias vssh='vim ~/.ssh/config'
 alias vzsh='vim ~/.zshrc'
 

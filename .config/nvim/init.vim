@@ -1,3 +1,4 @@
+" NVIM config
 set number  " numbered lines
 set ruler  " row,col in bottom right
 set hlsearch  " highlight search results
