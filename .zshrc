@@ -10,8 +10,8 @@ setopt notify  # immediately report changes in background jobs - may not be work
 
 # Keep 1000 lines of history within the shell and save it to ~/.zsh_history:
 HISTFILE=~/.zsh_history
-HISTSIZE=1000
-SAVEHIST=1000
+SAVEHIST=10000
+HISTSIZE=10000
 ### End of lines configured by zsh-newuser-install
 
 ### The following lines were added by compinstall

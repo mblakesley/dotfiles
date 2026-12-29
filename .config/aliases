@@ -1,6 +1,4 @@
 # Shell
-# Here and elsewhere in this file, we swap out the BSD cmd for the GNU version using the coreutils pkg.
-# We do so here to gain access to the "group dirs first" option.
 alias ll='eza -lF --group-directories-first'
 alias lla='ll -a'
 alias lld='ll -d'
@@ -123,17 +121,6 @@ alias gsws='gsw staging'
 alias gswsu='gsws; gpl'
 alias gswp='gsw production'
 alias gswpu='gswp; gpl'
-if [[ $0 != 'bash' ]]; then
-	alias -g h1='HEAD~1'
-	alias -g h2='HEAD~2'
-	alias -g h3='HEAD~3'
-	alias -g h4='HEAD~4'
-	alias -g h5='HEAD~5'
-	alias -g h6='HEAD~6'
-	alias -g h7='HEAD~7'
-	alias -g h8='HEAD~8'
-	alias -g h9='HEAD~9'
-fi
 
 # HTTPie
 alias httpm='http --print=hbm'  # This is what -m should actually do, IMO
@@ -156,8 +143,8 @@ alias tfim='tf import'
 alias tfi='tf init'
 alias tfp='tf plan'
 alias tfsh='tf show'
-alias tfstm='tf state mv'
-alias tfstr='tf state rm'
+alias tfstmv='tf state mv'
+alias tfstrm='tf state rm'
 alias tfstsh='tf state show'
 
 # Docker
